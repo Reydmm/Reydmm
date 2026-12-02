@@ -1,43 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
-<title id="title">REYDMM — midnight developer profile</title>
-<desc id="desc">A moody midnight developer banner with a rain-streaked window, distant violet city lights, a glowing monitor, and the name REYDMM.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="340" viewBox="0 0 1600 340">
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050711"/><stop offset=".52" stop-color="#101326"/><stop offset="1" stop-color="#211333"/></linearGradient>
-  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111b31"/><stop offset="1" stop-color="#21183b"/></linearGradient>
-  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#67e8f9"/><stop offset=".55" stop-color="#a78bfa"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
-  <radialGradient id="aura"><stop stop-color="#7552d9" stop-opacity=".45"/><stop offset="1" stop-color="#7552d9" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a5b4fc" stroke-opacity=".055"/></pattern>
-  <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
-  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#080817"/><stop offset=".48" stop-color="#17102d"/><stop offset="1" stop-color="#090b18"/></linearGradient>
+ <radialGradient id="purple"><stop stop-color="#8b35e8" stop-opacity=".5"/><stop offset="1" stop-color="#170b2a" stop-opacity="0"/></radialGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#242044"/><stop offset="1" stop-color="#080b1b"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="rain" width="42" height="54" patternUnits="userSpaceOnUse"><path d="M8 0L1 32M28 10L20 48M40 0L34 26" stroke="#a8a0ff" stroke-opacity=".27" stroke-width="2"/></pattern>
 </defs>
-<rect width="1600" height="520" rx="26" fill="url(#bg)"/>
-<rect width="1600" height="520" rx="26" fill="url(#grid)"/>
-<ellipse cx="1260" cy="230" rx="430" ry="300" fill="url(#aura)" filter="url(#blur)"/>
-<!-- Rainy window -->
-<rect x="1010" y="52" width="490" height="330" rx="12" fill="url(#glass)" stroke="#8790c5" stroke-opacity=".3"/>
-<path d="M1255 52V382M1010 218H1500" stroke="#9ba5d6" stroke-opacity=".25" stroke-width="5"/>
-<circle cx="1378" cy="135" r="44" fill="#c4b5fd" opacity=".13" filter="url(#blur)"/>
-<circle cx="1378" cy="135" r="24" fill="#dbeafe" opacity=".65"/>
-<g fill="#a78bfa" opacity=".42">
-<rect x="1045" y="282" width="34" height="100"/><rect x="1090" y="250" width="48" height="132"/><rect x="1150" y="300" width="28" height="82"/>
-<rect x="1300" y="270" width="38" height="112"/><rect x="1350" y="245" width="52" height="137"/><rect x="1415" y="292" width="34" height="90"/>
-</g>
-<g stroke="#c4d2ff" stroke-opacity=".35" stroke-width="2">
-<path d="M1060 72l-18 88m78-60-14 68m92-76-20 100m84-88-14 74m90-65-16 95m82-75-18 85m-345 32-12 62m170-46-13 68m152-58-14 63"/>
-</g>
-<!-- Desk and monitor silhouette -->
-<path d="M1020 425H1530" stroke="#8b8fb9" stroke-opacity=".3" stroke-width="4"/>
-<rect x="1160" y="325" width="260" height="145" rx="10" fill="#070a14" stroke="#8c7bd1" stroke-opacity=".55" stroke-width="3"/>
-<rect x="1174" y="339" width="232" height="116" rx="4" fill="#111a2e"/>
-<path d="M1194 370h76m-76 18h120m-120 18h88" stroke="url(#neon)" stroke-width="3" opacity=".7"/>
-<path d="M1278 470v22m-48 0h96" stroke="#77749e" stroke-width="7" stroke-linecap="round"/>
-<!-- Text -->
-<g font-family="Inter, Segoe UI, Arial, sans-serif">
-  <text x="112" y="154" font-size="22" letter-spacing="8" fill="#9ba8d5">MIDNIGHT MODE  /  DEVELOPER LOG</text>
-  <text x="104" y="272" font-size="112" font-weight="800" letter-spacing="3" fill="#f3f0ff" filter="url(#glow)">REYDMM</text>
-  <text x="112" y="330" font-size="27" letter-spacing="2" fill="#b9bfd8">PYTHON  ·  GIT  ·  GITHUB</text>
-  <text x="114" y="390" font-size="18" letter-spacing="3" fill="#818ba9">quiet nights. clean code. steady progress.</text>
-</g>
-<rect x="112" y="420" width="300" height="3" rx="2" fill="url(#neon)"/>
-<g fill="#a5b4fc" font-family="ui-monospace, monospace" font-size="18" opacity=".65"><text x="1450" y="90">&lt;/&gt;</text><text x="950" y="460">{ }</text><text x="820" y="112">01 / 09</text></g>
+<rect width="1600" height="340" fill="url(#bg)"/>
+<rect width="1600" height="340" fill="url(#purple)"/>
+<rect x="620" y="12" width="920" height="295" rx="7" fill="url(#glass)" stroke="#5b438e" stroke-width="4"/>
+<rect x="620" y="12" width="920" height="295" fill="url(#rain)"/>
+<path d="M1080 12V307M620 160H1540" stroke="#66508f" stroke-opacity=".65" stroke-width="5"/>
+<circle cx="1420" cy="50" r="52" fill="#c6a9ff" opacity=".17" filter="url(#glow)"/>
+<circle cx="1420" cy="50" r="25" fill="#e2d5ff" opacity=".62"/>
+<g fill="#4a2d78" opacity=".75"><path d="M1130 250h55v57h-55zM1200 220h72v87h-72zM1290 246h40v61h-40zM1350 205h68v102h-68zM1435 245h48v62h-48z"/></g>
+<g fill="#a96bff" opacity=".8"><path d="M1145 263h7v10h-7zM1163 263h7v10h-7zM1220 236h8v12h-8zM1240 236h8v12h-8zM1370 222h8v12h-8zM1390 222h8v12h-8z"/></g>
+<!-- desk, monitor and seated silhouette -->
+<path d="M0 300H1600V340H0z" fill="#070812"/>
+<rect x="1010" y="202" width="210" height="118" rx="6" fill="#050611" stroke="#4e3979" stroke-width="4"/>
+<rect x="1023" y="214" width="184" height="92" fill="#10152b"/>
+<path d="M1040 238h70m-70 15h120m-120 15h90" stroke="#a879f7" stroke-width="3" opacity=".8"/>
+<path d="M1105 320v18m-48 0h96" stroke="#37304e" stroke-width="9"/>
+<!-- anime-inspired seated figure silhouette -->
+<path d="M520 340Q510 270 566 220Q585 181 632 160Q673 141 707 169Q744 195 758 235Q797 249 826 285L865 340Z" fill="#05050d"/>
+<path d="M583 220Q582 162 630 126Q679 91 720 128Q752 157 737 208Q712 248 653 253Q607 249 583 220Z" fill="#080812"/>
+<path d="M596 169Q630 115 698 126Q666 145 656 180Q627 174 596 194Z" fill="#171126"/>
+<path d="M615 190Q646 182 672 202" stroke="#21173b" stroke-width="7" fill="none"/>
+<path d="M694 205Q720 225 747 260" stroke="#120e22" stroke-width="20" fill="none"/>
+<!-- inset portrait -->
+<circle cx="150" cy="260" r="92" fill="#080711" stroke="#8a55d4" stroke-width="3"/>
+<circle cx="150" cy="260" r="81" fill="#1b1530"/>
+<path d="M75 310Q86 244 124 211Q158 186 190 218Q224 248 226 310Z" fill="#070711"/>
+<path d="M102 240Q102 191 148 186Q193 184 207 224Q190 215 174 220Q151 207 133 232Q119 248 102 240Z" fill="#080812"/>
+<path d="M125 254h18m23 0h18" stroke="#bca5ed" stroke-width="3" opacity=".7"/>
+<text x="850" y="116" font-family="Arial,sans-serif" font-size="75" font-weight="900" letter-spacing="10" fill="#a65cff" opacity=".95" filter="url(#glow)" transform="rotate(-4 850 116)">REYDMM</text>
+<text x="1170" y="151" font-family="Arial,sans-serif" font-size="26" fill="#d2b7ff" opacity=".85">dead inside...</text>
+<text x="270" y="280" font-family="Arial,sans-serif" font-size="18" letter-spacing="5" fill="#9b83c6" opacity=".8">MIDNIGHT / MODE</text>
+<path d="M0 326H1600" stroke="#7d45bb" stroke-opacity=".4" stroke-width="2"/>
 </svg>
