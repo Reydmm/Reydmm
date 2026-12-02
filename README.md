@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="[https://raw.githubusercontent.com/Reymm/Reydmm/main/assets/banner.svg](https://pin.it/2jUHL9SEV)" width="100%" alt="REYDMM — midnight developer banner"/>
+<a href="https://pin.it/2jUHL9SEV"><img src="https://raw.githubusercontent.com/Reydmm/Reydmm/main/assets/banner.svg" width="100%" alt="REYDMM — midnight developer banner"/></a>
 
 # Привет! Я **Reydmm** 👋
 
