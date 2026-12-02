@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://pin.it/2jUHL9SEV"><img src="https://raw.githubusercontent.com/Reydmm/Reydmm/main/assets/banner.svg" width="100%" alt="REYDMM — midnight developer banner"/></a>
+<a href="https://pin.it/2jUHL9SEV"><img src="https://raw.githubusercontent.com/Reydmm/Reydmm/main/assets/%D0%9F%D1%81%D0%B8%D1%85%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%B0%D0%BD%D0%B8%D0%BC%D0%B5%20%D0%B0%D1%80%D1%82.jpg" width="100%" alt="REYDMM profile banner"/></a>
 
 # Привет! Я **Reydmm** 👋
 
