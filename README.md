@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Reydmm/Reydmm/main/assets/banner.svg" width="100%" alt="Vyacheslav — Student Developer banner"/>
+<img src="https://raw.githubusercontent.com/Reydmm/Reydmm/main/assets/banner.svg" width="100%" alt="REYDMM — midnight developer banner"/>
 
-# Привет! Я Вячеслав 👋
+# Привет! Я **Reydmm** 👋
 
 **Student Developer · Python · Git · GitHub**
 
